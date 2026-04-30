@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کافه موزیک</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <div class="content">
+      <div id="loader">
+            <span>در حال بارگزاری...</span>
+            </div>
+           <div>
+                <button id="toggle-theme">💡تغییر تم</button>
+            </div>
+
+         <div class="container">
+    
+           
+        <header>
+         
+            <h1>کافه موزیک🎧</h1>
+            <p>موزیک های زیبا و دلنشین</p>
+            <!-- نوار جستجو -->
+        <div class="search-section">
+         <input type="text" id="search-input" placeholder="🔍 جستجوی آهنگ یا خواننده ...">
+         <button id="search-btn">جستجو</button>
+             <button id="reset-search">نمایش همه</button>
+
+         </div>
+        </header>
+        <div class="categories">
+            <button class="category">موزیک رپ🎤</button>
+            <button class="category">موزیک پاپ🎹</button>
+            <button class="category">موزیک بین المللی🎸</button>
+            <button class="category">موزیک کلاسیک🎵</button>
+
+        </div>
+    </div>
+
+    <section class="episodes">
+        <div class="episode-card">
+            <img src="images/Screenshot 2026-04-29 131652.jpg" alt="cover">
+             <h2>ریمیکس دلداده</h2>
+             <p class="singer">دانیال، رضا، شایع، ناجی</p>
+            <audio controls>
+                <source src="Musics/Deldadeh2 (Alone & Veril).mp3">
+            </audio>
+        </div>
+
+        <div class="episode-card">
+            <img src="images/Screenshot 2026-04-29 131845.jpg" alt="cover">
+            <h2> ریمیکس زیبای Top Hits 2</h2>
+            <p class="singer">دیجی Hornet</p>
+            <audio controls>
+                <source src="Musics/4_5999329543049975885.mp3" type="">
+            </audio>
+        </div>
+
+        <div class="episode-card">
+            <img src="images/Screenshot 2026-04-29 132144.jpg" alt="cover">
+            <h2>ریمیکس سکوت سرد</h2>
+            <p class="singer">مهیاد، هیپاپولوژیست، پوری، ناجی، تتلو، یاس، سورنا</p>
+            <audio controls>
+                <source src="Musics/Sokoote Sard (Edixs Remix).mp3">
+            </audio>
+        </div>
+
+        <div class="episode-card">
+            <img src="images/Screenshot 2026-04-29 132235.jpg" alt="cover">
+         <h2>ریمیکس مرگ</h2>
+         <p class="singer">سورنا</p> 
+           <audio controls>
+                <source src="Musics/Aryanerg - Marg.mp3">
+            </audio>
+        </div>
+
+
+    </section>
+
+    <footer class="footer-content">
+        <div class="footer-about">
+            <p>تمام آهنگ های درج شده در سایت کافه موزیک با بهترین کیفیت می باشد. رسانه کافه موزیک طبق قوانین جمهوری اسلامی ایران فعالیت می کند .   </p>
+        </div>
+        <div class="footer-subscribe">
+            <h2>عضویت در خبرنامه📬</h2>
+            <form action="" id="subscribe-form">
+                <input type="email" placeholder="ایمیل شما" required>
+                <button type="submit">عضویت</button>
+            </form>
+            <p id="subscribe-msg" class="hidden">✅ عضویت شما با موفقیت انجام شد</p>
+        </div>
+
+        <div class="footer-contact">
+            <h2>تماس با ما📞</h2>
+            <form id="contact-form">
+                
+                    <input type="text" placeholder="نام شما" required>
+                    <input type="email" placeholder="ایمیل شما" required>
+                    <textarea placeholder="پیام شما"></textarea>
+                    <button type="submit">ارسال</button>
+
+                
+                <p id="contact-msg" class="hidden">پیام شما با موفقیت ارسال شد✅</p>
+
+            </form>
+        </div>
+
+        
+    </footer>
+<div class="footer-bottom">
+         <p>تمامی حقوق سایت محفوظ است.</p>
+        </div>
+    <script src="script.js"></script>
+</div>
+<div class="address">
+<p>شبکه های اجتماعی:</p>
+</div>
+<div class="socialmedia">
+    <a href="#"><i class="fab fa-telegram"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+
+</div>
+</body>
+
+</html>
